@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Placement Predictor Model</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+    }
+    label {
+      font-weight: bold;
+    }
+    input[type="number"], input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 12px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+<body style="background-color: #6d5e40;">
+
+
+  <h2>Student Placement Prediction Model</h2>
+  <form action="/predict" method="post">
+    <label for="internship">Internship Experience (0 & 1):</label>
+    <input type="number" id="internship" name="Internship_Experience" min="0" max="1" required>
+
+
+    <label for="projects">Projects Completed (1-5):</label>
+    <input type="number" id="projects" name="Projects_Completed" min="1" max="5" required>
+
+
+    <label for="communication">Communication Skills (1-10):</label>
+    <input type="number" id="communication" name="Communication_Skills" min="1" max="10" required>
+
+
+    <label for="extracurricular">Extra-Curricular Score (1-10):</label>
+    <input type="number" id="extracurricular" name="Extra_Curricular_Score" min="1" max="10" required>
+
+
+    <label for="academic">Academic Performance (1-10):</label>
+    <input type="number" id="academic" name="Academic_Performance" min="1" max="10" required>
+
+
+    <label for="cgpa">CGPA (1-10):</label>
+    <input type="number" id="cgpa" name="CGPA" min="1" max="10" required>
+
+
+    <label for="prevsem">Previous Semester Result (CGPA)(5-10):</label>
+    <input type="number" id="prevsem" name="Prev_Sem_Result" min="5" max="10" required>
+
+
+    <label for="iq">IQ Score (90-200):</label>
+    <input type="number" id="iq" name="IQ" min="90" max="200" required>
+
+
+    <button type="submit">Predict Placement</button>
+  </form>
+
+
+</body>
+</html>
